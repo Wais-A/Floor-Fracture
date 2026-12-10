@@ -64,10 +64,10 @@ Observe the first attempt before coaching. Ask what felt unfair or uncomfortable
 
 | Participant | Board fit, stepping lesson, first wave and optional stone | Advanced wave, loss, restart | Where they looked or needed help | Words of the player |
 | --- | --- | --- | --- | --- |
-| Several outside players | Played the game on Quest 3 | | | Enjoyed the game; no real complaints |
+| Family (wife and kids) | Stepped on tiles, fell and levelled up | | | Really liked it; the falls can feel too extreme at times and make them dizzy |
 
 | Follow-up | Record |
 | --- | --- |
-| Change selected, affected checklist item | None needed from this round. Next step: prepare a Meta Horizon Store listing, as testers suggested |
+| Change selected, affected checklist item | Point dizzy players to Reduced motion and fall skip, which already exist; next, offer Reduced motion before the first wave |
 | Before and after on the same scenario, build identifiers | |
 | Link to measurements, clips, and approved video | |
