@@ -39,6 +39,7 @@ A mixed-reality survival game for Meta Quest 3. Glass panes are fitted to your r
 
 - I have occasionally lost on a pane that should have been safe, and furniture edges can flicker against the brick while turning.
 - Outside testers enjoyed the game, but some found the full-motion falls intense enough to feel dizzy. **Reduced motion** in Settings softens the fall, and a pinch or A/X skips it.
+- In OVR Metrics Tool the game runs at about 73 FPS on the tiles and about 72 FPS after landing, but dips to about 68 FPS during a fall, below the 72 FPS target.
 - The first large shatter on a 64-pane board can take longer than the 13.9 ms frame budget, causing a brief hitch.
 - An early commit (`3265e4b`) contains a local Meta editor pairing credential. Current source and builds do not include it.
 
@@ -46,7 +47,7 @@ A mixed-reality survival game for Meta Quest 3. Glass panes are fitted to your r
 
 - **Comfort on first launch.** Offer Reduced motion before the first wave, so players prone to dizziness start with gentler falls.
 - **Meta Horizon Store release.** I have been encouraged to publish the game. That needs a release build, store art, a privacy policy covering spatial data, and Meta's Virtual Reality Checks (VRCs).
-- **Smoother shatters,** keeping every frame under the 13.9 ms budget.
+- **Smoother falls and shatters,** holding 72 FPS through the fall and keeping every frame under the 13.9 ms budget.
 - **More levels and hazards,** with an online leaderboard.
 - **Pass-and-play mode,** so friends in the same room can take turns on one board.
 
