@@ -100,7 +100,11 @@ Both views come from a Unity Play Mode run in Meta’s Rec Room fixture. The loc
 
 ## Credits and AI usage
 
-Wais Almakaleh is the solo student developer. Unity provides the engine and URP. Meta provides the Quest runtime, Meta XR SDK, MRUK and the licensed Floor Zone sample. AI assistants were used as pair programmers, with every design decision and headset test made by the developer:
+Wais Almakaleh is the solo student developer. Unity provides the engine and URP. Meta provides the Quest runtime, Meta XR SDK, MRUK and the licensed Floor Zone sample. The course design includes the original project pitch and a written first-minute walkthrough. [Asset credits and licenses](<./Docs/Asset credits.md>)
 
-- **OpenAI Codex:** SDK comparison, troubleshooting, design documentation, implementation and automated verification.
-- **Claude Code (Anthropic):** planning features in plan mode, implementing and debugging Unity C# scripts, driving the Unity Editor and the Meta XR Simulator for checks, Quest performance investigation with Meta's `metavr` tools, and README and documentation updates. The course design includes the original project pitch and a written first-minute walkthrough. [Asset credits and licenses](<./Docs/Asset credits.md>)
+### AI usage
+
+I used AI assistants as pair programmers. I made the design decisions, tested every change on the Quest 3, and decided what to keep:
+
+- **OpenAI Codex:** I used it to compare SDKs, troubleshoot, draft design documentation, implement features and run automated checks.
+- **Claude Code (Anthropic):** I used it to plan features in plan mode, write and debug Unity C# scripts, drive the Unity Editor and the Meta XR Simulator for checks, investigate Quest performance with Meta's `metavr` tools, and update the README and documentation.
