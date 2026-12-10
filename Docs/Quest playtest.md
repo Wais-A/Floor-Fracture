@@ -64,11 +64,10 @@ Observe the first attempt before coaching. Ask what felt unfair or uncomfortable
 
 | Participant | Board fit, stepping lesson, first wave and optional stone | Advanced wave, loss, restart | Where they looked or needed help | Words of the player |
 | --- | --- | --- | --- | --- |
-| A | | | | |
-| B | | | | |
+| Several outside players | Played the game on Quest 3 | | | Enjoyed the game; no real complaints |
 
 | Follow-up | Record |
 | --- | --- |
-| Change selected, affected checklist item | |
+| Change selected, affected checklist item | None needed from this round. Next step: prepare a Meta Horizon Store listing, as testers suggested |
 | Before and after on the same scenario, build identifiers | |
 | Link to measurements, clips, and approved video | |

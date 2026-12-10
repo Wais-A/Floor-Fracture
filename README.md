@@ -4,6 +4,13 @@ A solo mixed-reality survival game for Meta Quest 3. Step off cracking glass bef
 
 [Main project document](./FLOOR_FRACTURE.md) · [Implementation checklist](<./Floor Fracture — Master Project Checklist.md>) · [Course working PDF](<./Docs/Floor Fracture Final Design Working Draft.pdf>) · [Watch the 3:08 Editor rehearsal](<./Docs/Media/Floor Fracture gameplay rehearsal.mp4>)
 
+**Quest 3 demo video:** _link coming by December 11_
+
+## Requirements
+
+- **Hardware:** Meta Quest 3 (Quest 3S should work but is untested), a USB-C cable for sideloading, and a clear patch of floor with a saved Space Setup scan. Hand tracking or Touch controllers.
+- **Software:** Unity `6000.6.10f1` with Android Build Support (SDK, NDK, OpenJDK), Git with Git LFS, Meta Quest developer mode, and Android Platform Tools (`adb`). Optional: Meta XR Simulator for testing without a headset.
+
 ## Open the project
 
 Install Unity `6000.6.10f1` with Android Build Support, the Android SDK and NDK, and OpenJDK. Clone with Git LFS enabled, run `git lfs pull`, and open this directory in Unity Hub. Unity resolves Meta XR `209.0.0` and Unity OpenXR `1.19.0` and Unity OpenXR: Meta `2.7.0` from the package lockfile.
@@ -72,9 +79,16 @@ The previous boundary and shatter build used source `1da914c`. Stepping off the 
 
 ### Known issues and next playtests
 
-The wearer reported losing on safe glass and seeing the edge of furniture flicker against the brick while turning. The revised stance and depth rendering have passed Editor comparisons. The next real-room trial repeats an ordinary step at a seam, a head turn beside a chair and an off-center fall through the Water and Space chambers. Two first-time players will then try the tutorial, an advanced wave and Restart. [Wearer observations and retest steps](<./Docs/Verification/Quest 3 playtest.md>) · [Outside playtest sheet](<./Docs/Quest playtest.md>)
+The wearer reported losing on safe glass and seeing the edge of furniture flicker against the brick while turning. The revised stance and depth rendering have passed Editor comparisons. The next real-room trial repeats an ordinary step at a seam, a head turn beside a chair and an off-center fall through the Water and Space chambers. Several outside players have since played the game on Quest 3. They enjoyed it and raised no real complaints, and they suggested listing it on the Meta Horizon Store. [Outside playtest record](<./Docs/Quest playtest.md>) · [Wearer observations and retest steps](<./Docs/Verification/Quest 3 playtest.md>) · [Outside playtest sheet](<./Docs/Quest playtest.md>)
 
 On a fixed 64-pane Quest board, the first large shatter reached 78.18 ms without startup graphics preparation. With three graphics pipelines prepared before Welcome, fresh runs reached 19.42 and 15.75 ms. Both still exceeded the 13.9 ms target. The next comparison uses the wearer’s saved room. [Quest measurements](<./Docs/Quest performance.md>)
+
+## Future development
+
+- **Meta Horizon Store release.** Testers recommended publishing the game. That needs a store-ready release build, store art and a description, a privacy policy covering spatial data, and Meta's Virtual Reality Checks (VRCs).
+- **Frame-time spikes.** Bring the first large shatter under the 13.9 ms frame target on every board size.
+- **More levels and hazards**, with an online leaderboard for the highest level reached.
+- **Pass-and-play mode**, so friends in the same room can take turns on the same fitted board.
 
 ## Views from the Unity playthrough
 
@@ -86,4 +100,7 @@ Both views come from a Unity Play Mode run in Meta’s Rec Room fixture. The loc
 
 ## Credits and AI usage
 
-Wais Almakaleh is the solo student developer. Unity provides the engine and URP. Meta provides the Quest runtime, Meta XR SDK, MRUK and the licensed Floor Zone sample. Codex assisted with SDK comparison, troubleshooting, design documentation, implementation and automated verification. The course design includes the original project pitch and a written first-minute walkthrough. [Asset credits and licenses](<./Docs/Asset credits.md>)
+Wais Almakaleh is the solo student developer. Unity provides the engine and URP. Meta provides the Quest runtime, Meta XR SDK, MRUK and the licensed Floor Zone sample. AI assistants were used as pair programmers, with every design decision and headset test made by the developer:
+
+- **OpenAI Codex:** SDK comparison, troubleshooting, design documentation, implementation and automated verification.
+- **Claude Code (Anthropic):** planning features in plan mode, implementing and debugging Unity C# scripts, driving the Unity Editor and the Meta XR Simulator for checks, Quest performance investigation with Meta's `metavr` tools, and README and documentation updates. The course design includes the original project pitch and a written first-minute walkthrough. [Asset credits and licenses](<./Docs/Asset credits.md>)
