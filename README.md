@@ -10,9 +10,9 @@ A mixed-reality survival game for Meta Quest 3. Glass panes are fitted to your r
 - **Step to survive.** Amber cracks and a crackling sound mark the panes about to break. A ring underfoot shows which pane is holding you up.
 - **Rising difficulty.** Later levels add fog, sliding and patrolling panes, sweeping spotlights, lightning and jumps across gaps.
 - **Six fall endings:** Water, Lava, Tar Pit, Space, Sand and Snow, each with its own sound.
-- **Hands or controllers.** Press menu buttons with a fingertip, point and pinch, or use the controller ray and trigger. Grab and throw a stone onto the glass.
-- **Comfort and settings.** Reduced-motion falls, warning intensity, volume, an optional narrator and a fully virtual room mode. Works standing, and the menu is reachable when seated.
-- **Tutorial and saved progress.** An untimed stepping tutorial, plus level select for every level you have reached.
+- **Hands or controllers.** Press menu buttons with a fingertip, point and pinch, or use the controller ray and trigger. Controllers give a haptic buzz on menu buttons and rumble during falls.
+- **Comfort and settings.** Reduced-motion falls, warning intensity, volume, and an optional narrator, with a preview pane for the warning style. Works standing, and the menu is reachable when seated.
+- **Saved progress.** Level select for every level you have reached, and Retry on the level you lost.
 
 | Just before the glass breaks | Looking back up during a fall |
 |---|---|
