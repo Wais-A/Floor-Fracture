@@ -171,8 +171,8 @@ PlayerSettings:
   androidMaxAspectRatio: 2.4
   androidMinAspectRatio: 1
   applicationIdentifier:
-    Android: com.wa003.floorfracture
-    Standalone: com.wa003.Floor-fracture
+    Android: com.veri.floorfracture
+    Standalone: com.veri.Floor-fracture
     iPhone: com.Unity-Technologies.com.unity.template.urp-blank
     tvOS: com.Unity-Technologies.com.unity.template.urp-blank
   buildNumber:

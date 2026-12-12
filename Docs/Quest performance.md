@@ -104,7 +104,7 @@ Run the pulls from the directory where you want to keep the evidence. Select the
 
 ```sh
 adb pull /sdcard/Android/data/com.oculus.ovrmonitormetricsservice/files/CapturedMetrics/ OVR-Metrics/
-adb pull /sdcard/Android/data/com.wa003.floorfracture/files/Performance/ Floor-Fracture-Metrics/
+adb pull /sdcard/Android/data/com.veri.floorfracture/files/Performance/ Floor-Fracture-Metrics/
 ```
 
 ## Read the measurements
