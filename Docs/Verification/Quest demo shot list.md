@@ -13,7 +13,7 @@ Record Wais’s narration using the headset microphone or add a voice-over durin
 | 1:32–1:56 | Use **Development → Seed 379 · level 3**. Record a sliding pane beside ordinary glass. Catch it, hold the view as the ring settles, then show it crack and break in a later wave. Record this take when the fitted board offers a moving pane. |
 | 1:56–2:29 | Select Water and record a deadline loss from an off-center part of a pane. Start looking through the pane. Briefly look back at the glass and brick rising together, then follow the shaft toward the water. Keep the splash, underwater view and fade together. |
 | 2:29–2:52 | Select Space for another loss. Hold a downward view of the destination, then look ahead near impact so the landing and its change into the surrounding space read clearly. |
-| 2:52–3:05 | Show **Settings → Fall motion · Reduced** and its shortened landing. Cut to a fresh pinch or A/X press that skips another fall. |
+| 2:52–3:05 | Show **Settings → Fall motion · Reduced** and its shortened landing. Cut to a fresh held pinch or A/X press that skips another fall. |
 | 3:05–3:20 | Select **Restart** and show the intact board in the room. Put the repository address on screen. One possible closing line is “The same game adapts to different floors. Next I’d test what an offline coach could teach after a missed step. You can find Floor Fracture on my GitHub. Thanks for watching.” [Floor Fracture repository](https://github.com/Wais-A/Floor-Fracture) |
 
 Keep game sound in the edit. If you enable **Settings → Narration**, leave the practice or Results prompt audible before speaking. Record the furniture take and the falling-arena take as wearer observations, and describe any residual edge movement exactly as it appears.

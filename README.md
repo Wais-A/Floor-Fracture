@@ -38,7 +38,7 @@ A mixed-reality survival game for Meta Quest 3. Glass panes are fitted to your r
 ## Known issues
 
 - I have occasionally lost on a pane that should have been safe, and furniture edges can flicker against the brick while turning.
-- Outside testers enjoyed the game, but some found the full-motion falls intense enough to feel dizzy. **Reduced motion** in Settings softens the fall, and a pinch or A/X skips it.
+- Outside testers enjoyed the game, but some found the full-motion falls intense enough to feel dizzy. **Reduced motion** in Settings softens the fall, and a held pinch or A/X skips it.
 - In OVR Metrics Tool the game runs at about 73 FPS on the tiles and about 72 FPS after landing, but dips to about 68 FPS during a fall, below the 72 FPS target.
 - The first large shatter on a 64-pane board can take longer than the 13.9 ms frame budget, causing a brief hitch.
 - An early commit (`3265e4b`) contains a local Meta editor pairing credential. Current source and builds do not include it.

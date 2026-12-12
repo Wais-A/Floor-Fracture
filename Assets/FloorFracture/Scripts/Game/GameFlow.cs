@@ -59,6 +59,8 @@ namespace FloorFracture
         QuestRunMetrics metrics;
         OVRHand[] trackedHands;
         bool skipPinchHeld;
+        double? skipPinchSince;
+        const double SkipPinchHoldSeconds=.3;
         bool reduced, gentle, narrated, levelFinished, appPaused;
         int volume, endingIndex=-1;
         double waitUntil;
@@ -209,7 +211,7 @@ namespace FloorFracture
         void Settings()
         {
             Room.ShowClearance(false);
-            Stage=GameStage.Settings; Panel.Show("Settings","Use the controller Menu button or hand menu gesture to pause. During a fall, pinch or press A or X to skip.",
+            Stage=GameStage.Settings; Panel.Show("Settings","Use the controller Menu button or hand menu gesture to pause. During a fall, pinch and hold or press A or X to skip.",
                 Choice("Fall motion  ·  "+(reduced?"Reduced":"Full"),()=>{reduced=!reduced; if (BoardView) BoardView.ReducedMotion=reduced; SaveSettings(); Settings();}),
                 Choice("Warning  ·  "+(gentle?"Gentle":"Standard"),()=>{gentle=!gentle; SaveSettings(); Settings();}),
                 Choice("Volume  ·  "+volume*25+"%",()=>{volume=(volume+1)%5; SaveSettings(); sound.SetVolume(volume/4f); Settings();}),
@@ -475,7 +477,7 @@ namespace FloorFracture
                 Stage=GameStage.Fall;
                 Panel.Hide();
                 Ending.SetTrackingPaused(false);
-                skipPinchHeld=HasSkipPinch();
+                skipPinchHeld=HasSkipPinch(); skipPinchSince=null;
                 return;
             }
             if(levelFinished) AdvanceLevel();
@@ -506,7 +508,7 @@ namespace FloorFracture
             }
             Ending.SetOpening(board.TransformPoint(GlassGeometry.Ground(hit)),State.Pitch,board.eulerAngles.y);
             Panel.Hide(); Ending.Begin(Panel.Head,reduced,ShowResults,developmentPreview);
-            skipPinchHeld = HasSkipPinch();
+            skipPinchHeld = HasSkipPinch(); skipPinchSince = null;
         }
 
         bool HasSkipPinch()
@@ -530,10 +532,13 @@ namespace FloorFracture
                 }
                 return;
             }
+            // A reflexive pinch must not skip: only a fresh pinch held for SkipPinchHoldSeconds counts.
             bool pinch = HasSkipPinch();
-            if ((pinch && !skipPinchHeld) || OVRInput.GetDown(OVRInput.Button.One, OVRInput.Controller.LTouch)
+            if (!pinch) skipPinchHeld = false;
+            skipPinchSince = pinch && !skipPinchHeld ? skipPinchSince ?? GameplayTime : null;
+            if (GameplayTime - skipPinchSince >= SkipPinchHoldSeconds) { skipPinchHeld = true; skipPinchSince = null; Ending.Skip(); }
+            if (OVRInput.GetDown(OVRInput.Button.One, OVRInput.Controller.LTouch)
                 || OVRInput.GetDown(OVRInput.Button.One, OVRInput.Controller.RTouch)) Ending.Skip();
-            skipPinchHeld = pinch;
 #if UNITY_EDITOR
             if(UnityEngine.InputSystem.Keyboard.current?.spaceKey.wasPressedThisFrame==true) Ending.Skip();
 #endif

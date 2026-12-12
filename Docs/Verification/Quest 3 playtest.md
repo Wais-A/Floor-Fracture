@@ -36,7 +36,7 @@ The same Quest separately rendered an 8 × 8 synthetic board with 60 cm panes. I
 | Water and Space | From safe glass, identify the landing before taking a loss in that run. Watch Water during the approach and Space just before and after impact. For selected landings use **Development → Next ending**. |
 | Furniture | Turn gently beside a real chair and look between its legs. Check the bottom of the couch and both the old and new location of a bin moved outside the arena. |
 | Level 3 | Select **Development → Seed 379 · level 3**. On a board with two adjacent openings, catch a moving pane and compare its appearance, warning and shards with the neighboring glass. Note which pane the ring follows. |
-| Input and comfort | Try each controller independently, a hand poke, Reduced, a fresh pinch or A/X to Skip, and Restart. Optional **Settings → Narration** plays the tutorial and Results lines from the APK. |
+| Input and comfort | Try each controller independently, a hand poke, Reduced, a fresh held pinch (about 0.3 s) or A/X to Skip, and Restart. Optional **Settings → Narration** plays the tutorial and Results lines from the APK. |
 
 ## Surrounding-floor review
 
