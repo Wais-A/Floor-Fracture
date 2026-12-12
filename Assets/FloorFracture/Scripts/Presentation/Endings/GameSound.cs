@@ -12,6 +12,7 @@ public sealed class GameSound : MonoBehaviour
     // The game sets each sound source's own Volume while it plays: one of these levels times the player's Volume setting.
     [Header("Sound levels, before the player's Volume setting")]
     [SerializeField, Range(0, 1)] float menuClick = .38f;
+    [SerializeField, Range(0, 1), Tooltip("A tracked hand pointing at a new menu row. Hands have no vibration.")] float menuHover = .12f;
     [SerializeField, Range(0, 1)] float levelComplete = .54f;
     [SerializeField, Range(0, 1)] float countdownTick = .66f;
     [SerializeField, Range(0, 1)] float countdownGo = .84f;
@@ -272,6 +273,7 @@ public sealed class GameSound : MonoBehaviour
     }
 
     public void Click() => Cue(click, menuClick);
+    public void Hover() => Cue(click, menuHover);
     public void Completion() => Cue(clear, levelComplete);
     // Let the fall effects take over without seeking or restarting the score.
     internal void SetMusicAudible(bool audible)

@@ -12,7 +12,7 @@ namespace FloorFracture.Editor
         // Every sound level the game uses, as GameSound's Inspector fields.
         private static readonly string[] SoundLevels =
         {
-            "menuClick", "levelComplete", "countdownTick", "countdownGo", "music", "lampHum", "openingDraft", "thunder",
+            "menuClick", "menuHover", "levelComplete", "countdownTick", "countdownGo", "music", "lampHum", "openingDraft", "thunder",
             "paneImpact", "paneImpactMany", "glassFragments", "shaftEcho", "glassStrain",
             "fallAir", "fallRoar", "endingAmbience", "landingImpact", "softLandingImpact", "tarSuction"
         };

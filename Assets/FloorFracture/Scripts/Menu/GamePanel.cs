@@ -595,7 +595,7 @@ namespace FloorFracture
             if (!Visible || args.Canvas != menuCanvas || !args.PointerId.HasValue) return;
             int id = args.PointerId.Value;
             int side;
-            bool haptics = false;
+            bool haptics = false, tracked = false;
 #if UNITY_EDITOR
             if (desktop.Active && (id == PanelController.EditorLeftId || id == PanelController.EditorRightId))
                 side = id == PanelController.EditorLeftId ? 0 : 1;
@@ -611,9 +611,13 @@ namespace FloorFracture
                 if (controller == null && hand == null) return;
                 side = (controller?.Handedness ?? hand.Handedness) == Handedness.Left ? 0 : 1;
                 haptics = controller != null;
+                tracked = hand != null;
             }
             int index = rows.FindIndex(r => r.Rect.gameObject == args.Hovered);
             var pointer = pointers[side];
+            // Hands cannot vibrate, so a quiet click marks a newly hovered row instead.
+            if (hover && active && tracked && sound && index >= 0 && index < choices.Length && index != pointer.Hover && rows[index].Button.interactable)
+                sound.Hover();
             if (hover) pointer.Hover = active ? index : -1;
             else pointer.Pressed = active ? index : -1;
             if (active && index >= 0 && haptics) pointer.Pulse(hover ? 0.12f : 0.32f, hover ? 0.018f : 0.048f);
