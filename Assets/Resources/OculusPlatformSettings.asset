@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: OculusPlatformSettings
   m_EditorClassIdentifier: Oculus.Platform::Oculus.Platform.PlatformSettings
   ovrAppID: 
-  ovrMobileAppID: 
+  ovrMobileAppID: 1567289333128018
   ovrUseMobileAppIDInEditor: 0
   ovrUseStandalonePlatform: 1
