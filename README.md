@@ -2,7 +2,7 @@
 
 A mixed-reality survival game for Meta Quest 3. Glass panes are fitted to your real, scanned floor. When a pane cracks, step onto a safe one before the countdown reaches zero, or fall through into one of six chambers 80 m below.
 
-**Demo video:** _link coming by December 11_
+**Demo video:** [Watch on Google Drive](https://drive.google.com/file/d/1KkyiITmPdHQmwuXf5sJBeYE2vknu9BD5/view?usp=sharing)
 
 ## Features
 
