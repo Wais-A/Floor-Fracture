@@ -131,3 +131,8 @@ InitTestScene*.unity*
 
 # macOS
 .DS_Store
+
+# Android signing keys and their passwords
+*.keystore
+*.jks
+keystore.properties
