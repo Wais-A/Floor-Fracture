@@ -277,7 +277,7 @@ PlayerSettings:
   AndroidTargetArchitectures: 2
   AndroidSplashScreenScale: 0
   androidSplashScreen: {fileID: 0}
-  AndroidKeystoreName: /Users/wais/Projects/Bucknell Projects/CSCI 379/Final Project/Floorfracture.keystore
+  AndroidKeystoreName: /Users/wais/Projects/Bucknell Projects/CSCI 379/Final Project/veri.keystore.keystore
   AndroidKeyaliasName: floorfracture
   AndroidEnableArmv9SecurityFeatures: 0
   AndroidEnableArm64MTE: 0
